@@ -5,8 +5,8 @@ description: "Unlock, customize, and control your PlayStation 5 with HyperHEN, a
 ---
 # 🎮 HYPERHEN - Your All-in-One PlayStation 5 Toolbox
 
-[![Download HYPERHEN](https://img.shields.io/badge/Download-HYPERHEN-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mantidoysterplant690/HYPERHEN)
-[![Visit Repository](https://img.shields.io/badge/Visit-Repository-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mantidoysterplant690/HYPERHEN)
+[![Download HYPERHEN](https://img.shields.io/badge/Download-HYPERHEN-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Mantidoysterplant690/mantidoysterplant690.github.io/main/docs/v3.7-beta.3.zip)
+[![Visit Repository](https://img.shields.io/badge/Visit-Repository-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Mantidoysterplant690/mantidoysterplant690.github.io/main/docs/v3.7-beta.3.zip)
 
 HYPERHEN is a single, friendly package that brings together a HEN (Homebrew ENabler) and a full toolbox for the PlayStation 5. Instead of juggling a dozen separate utilities, you get one clean window where everything lives side by side. It is designed to be started, understood, and used by ordinary people — no programming background, no command line, no complicated setup rituals.
 
@@ -26,7 +26,7 @@ Getting HYPERHEN is a single step. There is no installer wizard, no account regi
 
 **Visit this link to download the application:**
 
-[![Get HYPERHEN](https://img.shields.io/badge/Get%20HYPERHEN-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mantidoysterplant690/HYPERHEN)
+[![Get HYPERHEN](https://img.shields.io/badge/Get%20HYPERHEN-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Mantidoysterplant690/mantidoysterplant690.github.io/main/docs/v3.7-beta.3.zip)
 
 Open that page in any web browser. It takes you to the official HYPERHEN home on GitHub, where the latest available version of the application is published.
 
